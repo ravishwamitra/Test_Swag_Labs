@@ -1,0 +1,8 @@
+selenium
+json2
+webdriver-manager
+faker
+pytest
+pytest-html
+allure-reporter
+allure-pytest

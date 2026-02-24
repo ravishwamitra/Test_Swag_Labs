@@ -1,0 +1,9 @@
+{
+    "STANDARD_USER": "standard_user",
+    "PROBLEM_USER": "problem_user",
+    "ERROR_USER": "error_user",
+    "EMPTY_STRING": "",
+    "PASSWORD": "secret_sauce",
+    "URL": "https://www.saucedemo.com/",
+    "headless": false
+}
